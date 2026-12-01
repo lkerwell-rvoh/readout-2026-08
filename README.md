@@ -32,7 +32,7 @@ product design brief; the technical PRD is a separate document.
 
 - `/myplan/deck/` — early-concept walkthrough deck, 15 slides
 - `/myplan/breakdown/` — one page: key components, tools to support intervention, and components of behavior change
-- `/myplan/concept/` — app concept, the plan as a syllabus, 21 screen sketches
+- `/myplan/concept/` — app concept, the plan as a syllabus, 24 sketches of 22 screens
 - `/myplan/review/` — UX review of the app concept
 - `/myplan/prototype/` — tappable prototype of the app concept, 22 screens and 9 working paths
 - `/myplan/walkthrough/` — the first four weeks in 17 steps and three points, for the team
