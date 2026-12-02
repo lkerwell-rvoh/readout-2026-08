@@ -1,6 +1,6 @@
 # Protected documents
 
-Twenty-five encrypted static pages, in three groups.
+Twenty-six encrypted static pages, in four groups.
 
 **2027 strategy**
 
@@ -38,6 +38,10 @@ product design brief; the technical PRD is a separate document.
 - `/myplan/walkthrough/` — the first four weeks in 17 steps and three points, for the team
 - `/myplan/v2/` — MyPlan v2: visit-note bullets become weekly goals, with a visit-to-visit roadmap, in 14 steps
 - `/myplan/customize/` — secondary concept: customize a goal, one flow shown on three example goals
+
+**Goals**
+
+- `/goals/by-session/` — the goal library mapped to the weekly group sessions: which goals each session names, teaches, or relates to, across 42 weeks
 
 Each page is AES-256-CBC encrypted with a key derived via PBKDF2-HMAC-SHA256
 (6,000,000 iterations) and authenticated with HMAC-SHA256. Decryption happens
