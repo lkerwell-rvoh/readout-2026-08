@@ -1,6 +1,6 @@
 # Protected documents
 
-Twenty-six encrypted static pages, in four groups.
+Twenty-eight encrypted static pages, in four groups.
 
 **2027 strategy**
 
@@ -38,6 +38,8 @@ product design brief; the technical PRD is a separate document.
 - `/myplan/walkthrough/` — the first four weeks in 17 steps and three points, for the team
 - `/myplan/v2/` — MyPlan v2: visit-note bullets become weekly goals, with a visit-to-visit roadmap, in 14 steps
 - `/myplan/customize/` — secondary concept: customize a goal, one flow shown on three example goals
+- `/myplan/coach/` — the plan for a group coaching program: goals shared after a group visit, picked after the visit, in 10 steps
+- `/myplan/v3/` — MyPlan v3: one home page for three programs, with the week's focus and a set of recommended goals, in 9 steps
 
 **Goals**
 
